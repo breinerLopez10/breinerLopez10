@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 204" width="440" height="204" role="img" aria-label="UNEvento: Eventos académicos y culturales de la Universidad Nacional, sede Bogotá." font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif"><rect x="1" y="1" width="438" height="194" rx="14" fill="#0f0d17" stroke="#2f2945" stroke-width="1.5"/><text x="26" y="48" font-size="25" font-weight="700" fill="#f3f0ff">UNEvento</text>
+ <text x="414" y="46" text-anchor="end" font-size="16" font-weight="600" fill="#a78bfa">Ver demo →</text>
+ <text font-size="18.5" fill="#aaa3c2"><tspan x="26" y="86">Eventos académicos y culturales de la</tspan><tspan x="26" y="112">Universidad Nacional, sede Bogotá.</tspan></text>
+ <path d="M26 140H414" stroke="#2f2945"/><text x="26" y="169" font-size="16.5" font-weight="600" fill="#f3f0ff">Aplicación web</text></svg>
